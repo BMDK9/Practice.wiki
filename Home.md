@@ -1,1 +1,1 @@
-Welcome to the PlusHomeWork wik
+[Interface 활용 리팩토링](https://github.com/BMDK9/PlusHomeWork/wiki/Interface-%ED%99%9C%EC%9A%A9-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81)
